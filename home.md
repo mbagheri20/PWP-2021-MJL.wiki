@@ -1,9 +1,8 @@
 |**Programmable Web Project** <br/>   *Spring 2021*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+|**Project title** |  Material Database  |                       
+|Author 1 name|  Mohammad Bagheri      |                 
+|Author 2 name|  Joni Barsk       |                
+|Author 3 name|  Lasse Hyyryläinen       |                   
+|Evaluation mode |   6 Delivrable   |                   
