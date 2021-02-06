@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: *Write here your description* DL 1. The API consists of a interface for user facing applications. API provides HTTP request methods for receiving and manipulating material data. user-end is detached as it allows possible future client to tailor material usage as they see fit. for example receiving list of materials relevant to another material.
 
 ## Main concepts and relations
 ---
