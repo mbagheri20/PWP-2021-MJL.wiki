@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: *Write here your description* DL 1. The API consists of a interface for user facing applications. API provides HTTP request methods for receiving and manipulating material data. user-end is detached as it allows possible future client to tailor material usage as they see fit. for example receiving list of materials relevant to another material.
 
 Material Database is an API give the ability to users for managing the different structure of materials and group them in a different type of material such as two and three dimensional. Each group of structures contains data for use in computational simulation such as bonding length, position, structure type, Fermi energy, and volume. Users can use this structure to simulate the material in simulation software easily. users can add new structures with their properties. The API provides searching that supports many filters like structure type, name, and Fermi energy. material database API also provides the functionality to add a new group of structures to make novel or predicted structures in new researches. Clients can use this API to implement simulation software that uses a very complex prediction method to describe the properties of new materials.
 ## Main concepts and relations
