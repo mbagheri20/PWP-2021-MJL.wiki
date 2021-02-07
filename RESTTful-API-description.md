@@ -229,6 +229,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
+|:------: |:----------:|:----------------:|
 |Overview |Mohammad Bagheri|2 hours|
 |Main concepts and relations|Group work| what's up with this|
 |API uses |Joni Barsk| hours| 
