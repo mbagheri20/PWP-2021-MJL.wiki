@@ -224,8 +224,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
-
+:pencil2: Many if not all API, which revolve around food would be similar, we have list of products, and very detailed information of each product. In addition we would have some calculus that could combine the calories of delivered food or something similar. Only difference being that instead of an transaction of money or review ticket. the database instead receives a list of results for these specific food combination. 
 
 
 ## Resources allocation
