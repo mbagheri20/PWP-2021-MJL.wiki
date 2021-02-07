@@ -231,7 +231,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Overview |Mohammad Bagheri|2 hours|
-|Main concepts and relations|Group work| what's up with this|
+|Main concepts and relations| Lasse | 0,5 hours|
 |API uses |Joni Barsk| hours| 
 |Related work |Lasse| hours| 
 |||| 
