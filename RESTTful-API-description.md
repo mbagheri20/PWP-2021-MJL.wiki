@@ -181,7 +181,7 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text* Most simplistic answer is a client which is interested in showing information of the materials , and a client that is interested in using these materials. Former being for humans, and latter for simulation tools. Simulation would not necessarily need an interface and via HTTP requests gains the necessary materials for simulation. Human client would be more interested in maintaining the material database, such as adding and removing elements and observing simulation results.
 
 
 
