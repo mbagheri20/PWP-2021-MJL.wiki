@@ -141,7 +141,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
-![Alt text here](Untitled Diagram.svg)
+![Entity diagram](https://github.com/mbagheri20/PWP-2021-MJL/blob/drawio/Untitled%20Diagram.svg)
 
 
 ## API uses
