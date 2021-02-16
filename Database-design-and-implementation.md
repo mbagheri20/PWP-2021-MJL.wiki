@@ -109,12 +109,59 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+<strong>Material</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|MC ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key in Fermi and material structure type| 
+|Structure Name|String|string value with maximum characters 50, can not be null|Name of Materials||| 
+
+<strong>Material Volume</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|MV ID|int|integer values, can not be null|this is primary key for Material Volume table|unique primary key|primary key,foreign key in material table| 
+|size a|float|float value between 0.0001 to 20|lattice parameter A||| 
+|size b|float|float value between 0.0001 to 20|lattice parameter B||| 
+|size c|float|float value between 0.0001 to 20|lattice parameter C||| 
+
+<strong>Material Other</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|MO ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key in material table| 
+|bonding length|float|float value between 0.0001 to 5, can not be null|atoms bonding lengths||| 
+
+<strong>Fermi</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|MF ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key in Material and material structure type and Material volume| 
+|MC ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key in material table| 
+|MV ID|int|integer values, can not be null|this is primary key for Material Volume table|unique primary key|primary key,foreign key in material volume table|
+|MO ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key in material other table|
+|Fermi|float|float value between 0 to 100|Fermi Energy Value|||
+
+<strong>Simulation Results</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|MS ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key| 
+|MF ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key belong to Material and material structure type and Material volume| 
+|MC ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key belong to material table| 
+|MV ID|int|integer values, can not be null|this is primary key for Material Volume table|unique primary key|primary key,foreign key belong to material volume table|
+|MO ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key belong to material other table|
+|time|float|float value between 0 to 100, can not be null|Simulation time in hours|||
+|stable|boolean|True or Flase, can not be null|check the stability of structure|||
+|total energy|float|float value between 0 to 1000|Total Energy of structure|||
+
+<strong>Material Structure Type</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|MS ID|int|integer values, can not be null|this is primary key for Material structure type table|unique primary key|| 
+|structure type|String|string value with maximum characters 50, can not be null|structure type in birilioun zone||| 
+|Dimention type|String|string value with maximum characters 64, can not be null|structure dimention 2D or 3D||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
