@@ -185,8 +185,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text* Most simplistic answer is a client which is interested in showing information of the materials , and a client that is interested in using these materials. Former being for humans, and latter for simulation tools. Simulation would not necessarily need an interface and via HTTP requests gains the necessary materials for simulation. Human client would be more interested in maintaining the material database, such as adding and removing elements and observing simulation results.
+:pencil2: *Write here your text* Most simplistic answer is a client which is interested in showing information of the materials , and a client that is interested in using these materials. We would have human clients that add, delete and modify the materials in the database and they could also view the results of different simulations. This would be done via website and with HTTP requests in the URL or an interface which would be more pleasant to use.
 
+A machine client would run the simulations and would contact the web API with a HTTP request. The request would contain information about which material and which attributes the machine would like to run on the simulation.
 
 
 ## Related work
