@@ -142,19 +142,6 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |MO ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key in material other table|
 |Fermi|float|float value between 0 to 100|Fermi Energy Value|||
 
-<strong>Simulation Results</strong>
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|MS ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key| 
-|MF ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key belong to Material and material structure type and Material volume| 
-|MC ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key belong to material table| 
-|MV ID|int|integer values, can not be null|this is primary key for Material Volume table|unique primary key|primary key,foreign key belong to material volume table|
-|MO ID|int|integer values, can not be null|this is primary key for Material table|unique primary key|primary key,foreign key belong to material other table|
-|time|float|float value between 0 to 100, can not be null|Simulation time in hours|||
-|stable|boolean|True or Flase, can not be null|check the stability of structure|||
-|total energy|float|float value between 0 to 1000|Total Energy of structure|||
-
 <strong>Material Structure Type</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
