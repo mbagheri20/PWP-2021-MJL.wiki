@@ -229,7 +229,9 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: Many if not all API, which revolve around food would be similar, we have list of products, and very detailed information of each product. In addition we would have some calculus that could combine the calories of delivered food or something similar. Only difference being that instead of an transaction of money or review ticket. the database instead receives a list of results for these specific food combination. 
+:pencil2: Many if not all API, which revolve around food would be similar, we have list of products, and very detailed information of each product. In addition we would have some calculus that could combine the calories of delivered food or something similar. Only difference being that instead of an transaction of money or review ticket. The database instead receives a list of results for these specific food combination. For example USDA FoodData Central API is an API developed for the USDA and researchers. The API provides access to different kinds of databases relating to food nutritional values. The API is a REST API since there is no state that is saved. All communication is done via HTTP requests and every request is a signle instance where no information is saved. Two end points for the API provide searching for a food with best matches the criteria and providing details on a specific food. A client would send a GET request to /food/<fdcid> to get detailed info about a food or foods to get info on multiple foods with given FDC ID. The client could also search for food with foods/search and list them with foods/list
+
+Other similar APIs are for example Nutritionix - Nutrition Database API and Edamam Nutrition Analysis.
 
 
 ## Resources allocation
