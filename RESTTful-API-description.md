@@ -236,7 +236,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Overview |Mohammad Bagheri|2 hours|
-|Main concepts and relations| Lasse Hyyryläinen | 0,5 hours|
+|Main concepts and relations| Lasse Hyyryläinen | 2 hours|
 |API uses |Joni Barsk| hours| 
 |Related work |Joni Barsk| hours| 
 |||| 
