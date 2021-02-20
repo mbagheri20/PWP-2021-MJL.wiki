@@ -145,7 +145,7 @@ The projects is set in two parts. We have material part and a simulation part. F
 
 
 We have five classes that represent the different parts of the individual material, and a class of results. The user has to login with a name and a password. There can be multiple different name and password pairs(name and password are of course one to one). Password and name would have each others id as a foreign key. The database can have multiple materials which only contain the name of the material which also works as the foreign key. Each material can have multiple "other" classes that have the materials bonding length which is a float and uses material id as a foreign key, multiple structure types that contain the name and a dimension(2D or 3D) which is a string and the material id (MC_id)as a foreign key. Each structure type and bonding length class pair has a one to one relation to fermi energy class which has material structure and material "other" as foreign keys. Each material also has a one to many relation to volume which contains 2-3 different size variables depending on the dimension of the material and it uses the material id as the foreign key. Database can also have multiple simulations and each material can have multiple simulations. Simulations are done on the specific material and its properties. Simulation has a timestamp, total energy and a boolean to tell if the result is stable. Simulations have every materials classes as foreign keys as it uses each one in the simulation.
-![Entity diagram](https://github.com/mbagheri20/PWP-2021-MJL/blob/drawio/Untitled%20Diagram.svg)
+![Entity diagram](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/Untitled%20Diagram.svg)
 
 
 ## API uses
