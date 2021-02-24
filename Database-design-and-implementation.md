@@ -151,7 +151,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |Dimention type|String|string value with maximum characters 64, can not be null|structure dimention 2D or 3D||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-https://github.com/mbagheri20/PWP-2021-MJL/blob/master/reltable.svg
+![Entity diagram](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/reltable.svg)
 ## Database implementation
 ---
 <details>
