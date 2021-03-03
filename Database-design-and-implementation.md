@@ -146,7 +146,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |Dimention type|String|string value with maximum characters 64, can not be null|structure dimention 2D or 3D||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-![Entity diagram](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/reltable.svg)
+![Entity diagram](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/diagramdl2v2.svg)
 ## Database implementation
 ---
 <details>
@@ -281,7 +281,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database design and implementation|Mohammad Bagheri|2 hours| 
-|Database implementation||| 
+|Database implementation| Lasse Hyyryläinen | 10 hours | 
 |Database testing||| 
 |||| 
 |||| 
