@@ -117,8 +117,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Material Collection   | "/api/material/"             | Resource for material's name                     |
+|Material Entry        | "/api/material/<handle>"             | Resource for entering Materials                     |
+|Other Material Collection| "/api/material_other/"             | Resource for bonding length                     |
+|Material  Volume  Collection| "/api/material_volume/"             | Resource for Material's size variables                     |
+|Material Fermi Collection| "/api/material_fermi/"             |  Resource for Material's fermi energy                    |
+|Material  Structure  Collection| "/api/material_structure/"             | Resource for Material's structure type and dimension                     |
+
 
 
 :pencil2: *Draw here your state machine diagram*
