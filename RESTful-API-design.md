@@ -118,15 +118,15 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |Material Collection   | "/api/material/"             | Resource for material's name                     |
-|Material Entry        | "/api/material/<handle>"             | Resource for individual material                   |
+|Material Entry        | "/api/material/handle"             | Resource for individual material                   |
 |Other Material Collection| "/api/material_other/"             | Resource for Material Other collection              |
-|Other Material Entry| "/api/material_other/<id>"             | Resource for bonding length                     |
+|Other Material Entry| "/api/material_other/id"             | Resource for bonding length                     |
 |Material  Volume  Collection| "/api/material_volume/"             | Resource for Material Volumes                    |
-|Material  Volume  Entry| "/api/material_volume/<id>"             | Resource for Material's size variables                     |
+|Material  Volume  Entry| "/api/material_volume/id"             | Resource for Material's size variables                     |
 |Material Fermi Collection| "/api/material_fermi/"             |  Resource for Material's fermi energy                    |
-|Material Fermi Entry| "/api/material_fermi/<id>"             |  Resource for Material's fermi energy                    |
+|Material Fermi Entry| "/api/material_fermi/id"             |  Resource for Material's fermi energy                    |
 |Material  Structure  Collection| "/api/material_structure/"             | Resource for Material's structure type and dimension |
-|Material  Structure  Entry| "/api/material_structure/<id>"             | Resource for Material's structure type and dimension |
+|Material  Structure  Entry| "/api/material_structure/id"             | Resource for Material's structure type and dimension |
 
 
 
