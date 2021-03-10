@@ -132,6 +132,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
+![Entity diagram](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/dl3diagram.svg)
 
 
 ## Uniform interface
