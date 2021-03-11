@@ -173,11 +173,16 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Material Collection|Get structures names|||Add a new material|| 
+|Material Entry|Get information of a structure|Edit information of a structure|||Delete that structure|  
+|Other Material Collection|Get structures bonding lengths by material name|||Add bonding length of materials||
+|Other Material Entry|Get bonding length of a material|||Edit bonding length|Delete a material bonding length|  
+|Material Volume Collection|Get materials volumes|||Add a new material volume||
+|Material Volume Entry|Get a material volume|||Add material lattice parameter a,b and/or c|Delete a material voulume|  
+|Material Fermi Collection|Get materials Fermi energies|||Add a Fermi energy||
+|Material Fermi Entry|Get a material Fermi energy value|||Edit Fermi energy of a material|Delete a Material Fermi Energy|
+|Material Structure Collection|Get materials structures types|||Add Material structuretype||
+|Material Structure Entry|Get a material Structure type|||Edit a material structure type|Delete a material structure type|  
 
 
 
