@@ -308,6 +308,7 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: *Write here your text*
+Main Principles of REST followed in the project are: Separation between Client-Server, Statelessness; as in all relevant data is the request(s). Simple yet effective methods allow client(s) to manipulate the resources effectively via an Uniform interface. Each separate resource address is unique yet accessible via multiple sources by the same parameters, thus being clearly distinct yet identical in method of accessability. Within the system, each resource is accessible from any other resource. This Connectedness can be witnessed from the state diagram.
 
 
 
