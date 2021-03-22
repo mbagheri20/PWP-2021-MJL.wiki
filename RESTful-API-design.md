@@ -310,6 +310,7 @@ You can get a maximum of 8.0 points in this section:
 :pencil2: *Write here your text*
 
 The main Principles of REST followed in the project are: Separation between Client-Server, Statelessness; as in all relevant data is the request(s). Simple yet effective methods allow the client(s) to manipulate the resources effectively via a Uniform interface. Each separate resource address is unique yet accessible via multiple sources by the same parameters, thus being clearly distinct yet identical in the method of accessibility. Within the system, each resource is accessible from any other resource. This Connectedness can be witnessed from the state diagram.
+
 **Addressability**: One of the important aspects of this API (i.e. materials, volumes) are exposed as resources. Every resource of this API can be addressed with a unique resource identifier (URI).
 
 **Statelessness**: No application state is stored on the server by the API and each request is handled in isolation. Previous actions or application state does not affect the handling of requests sent to this API.
