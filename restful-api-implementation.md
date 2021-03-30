@@ -79,30 +79,21 @@ A list of all implemented resources. Consider that not all resources that you ha
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Material Collection|Get structures names|||Add a new material|| 
-|Material Entry|Get information of a structure|Edit information of a structure|||Delete that structure|  
-|Other Material Collection|Get structures bonding lengths by material name|||Add bonding length of materials||
-|Other Material Entry|Get bonding length of a material|Edit bonding length|||Delete a material bonding length|  
+|Material Entry|Get information of a structure|Edit information of a structure|||Delete that structure|    
 |Material Volume Collection|Get materials volumes|||Add a new material volume||
 |Material Volume Entry|Get a material volume|Edit material lattice parameter a,b and/or c|||Delete a material voulume|  
 |Material Fermi Collection|Get materials Fermi energies|||Add a Fermi energy||
 |Material Fermi Entry|Get a material Fermi energy value|Edit Fermi energy of a material|||Delete a Material Fermi Energy|
-|Material Structure Collection|Get materials structures types|||Add Material structuretype||
-|Material Structure Entry|Get a material Structure type|Edit a material structure type|||Delete a material structure type|  
 
 
 |  Resource name       | Resource url | Supported Requests |
 |:-------------------: |:------------:|:--------------------:|
 |Material Collection   | "/api/material/"             |GET & POST|
 |Material Entry        | "/api/material/handle/"             |GET,PUT & DELETE|
-|Other Material Collection| "/api/material_other/"             |GET & POST|
-|Other Material Entry| "/api/material_other/id/"             |GET,PUT & DELETE|
 |Material  Volume  Collection| "/api/material_volume/"             |GET & POST|
 |Material  Volume  Entry| "/api/material_volume/id/"             |GET,PUT & DELETE|
 |Material Fermi Collection| "/api/material_fermi/"             |GET & POST|
 |Material Fermi Entry| "/api/material_fermi/id/"             |GET,PUT & DELETE|
-|Material  Structure  Collection| "/api/material_structure/"             |GET & POST|
-|Material  Structure  Entry| "/api/material_structure/id/"             |GET,PUT & DELETE|
-
 
 ## Resources implementation
 <details>
