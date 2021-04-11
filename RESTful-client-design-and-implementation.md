@@ -155,6 +155,8 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+![gui](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/untitled_page.png)
+
 ### Screen workflow
 
 ---
