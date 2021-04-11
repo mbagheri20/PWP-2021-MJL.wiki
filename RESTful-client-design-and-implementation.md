@@ -116,7 +116,7 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
-
+![](https://ibb.co/CPKGb1d)
 
 ## Client design
 ### GUI layout
