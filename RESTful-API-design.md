@@ -322,7 +322,7 @@ Uniform interface: Each HTTP request methods always mean the same regardless of 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|RESTful API design|Mohammad Bagheri & Lasse Hyyryläinen & Joni Barsk|4 hours| 
+|RESTful API design|Mohammad Bagheri & Lasse Hyyryläinen & Joni Barsk|6 hours| 
 |Uniform interface|Mohammad Bagheri|3 hours| 
-|REST conformance|Lasse Hyyryläinen & Joni Barsk|4 hours| 
+|REST conformance|Lasse Hyyryläinen & Joni Barsk|5 hours| 
 
