@@ -280,8 +280,6 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Database design and implementation|Mohammad Bagheri|2 hours| 
+|Database design and implementation|Mohammad Bagheri|5 hours| 
 |Database implementation| Lasse Hyyryläinen | 10 hours | 
-|Database testing||| 
-|||| 
-|||| 
+|Database testing|Joni Barsk| 4 hours| 
