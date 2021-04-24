@@ -218,9 +218,9 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|RESTful API implementation|Mohammad Bagheri| 4 hours| 
+|Resources implementation|Lasse Hyyryläinen & Joni Barsk| 12 hours | 
+|RESTful API testing|Lasse Hyyryläinen & Joni Barsk|10 hours| 
+
 
 
