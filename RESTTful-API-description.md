@@ -238,10 +238,8 @@ Other similar APIs are for example Nutritionix - Nutrition Database API and Edam
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Overview |Mohammad Bagheri|2 hours|
-|Main concepts and relations| Lasse Hyyryläinen | 0,5 hours|
-|API uses| Lasse Hyyryläinen | 1 hours|
-|Related work| Lasse Hyyryläinen | 1 hours|
-|API uses |Joni Barsk| hours| 
-|Related work |Joni Barsk| hours| 
+|Main concepts and relations| Lasse Hyyryläinen & Mohammad Bagheri | 1.5 hours|
+|API uses| Lasse Hyyryläinen & Joni Barsk | 2 hours|
+|Related work| Lasse Hyyryläinen & Joni Barsk | 2 hours|
 |||| 
 |||| 
