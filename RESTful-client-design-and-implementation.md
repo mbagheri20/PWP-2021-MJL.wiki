@@ -116,6 +116,14 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
+The client application of material database consists of a Human-Machine Interface for enabling connection to, manipulation, and selection of material structures and their technical properties for starting the simulation.
+
+The client adds new materials names with their properties such as volume, fermi energy to the database. Also, it is possible to edit the values in excited structures.
+The main purpose of the material database is to search structures in the database or sometimes find structures based on properties like volume we want to get the principal information of that structure and start a real simulation in material science. Also, users can save all new results in their database to use them in the future all provide important information for other people.
+
+In the following, you can find the diagram of functional requirements in the material database.
+
+
 ![wf](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/Wf.jpg)
 
 ## Client design
