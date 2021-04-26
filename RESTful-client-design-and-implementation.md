@@ -287,8 +287,7 @@ As you can see in the final version of GUI, everything is accessible in a window
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Client application description||| 
-|Functional requirements||| 
-|Client design||| 
-|Client implementation||| 
-|||| 
+|Client application description|Mohammad Bagheri|2 hours| 
+|Functional requirements|Mohammad Bagheri & Lasse Hyyryläinen|3 hours| 
+|Client design|Joni Barsk & Lasse Hyyryläinen|2 hours| 
+|Client implementation|Lasse Hyyryläinen|5 hours| 
