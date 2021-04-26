@@ -202,9 +202,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
-As you can see in the final version of GUI, everything is accessible in a window and the client can do everything in one window and depends on what the user selects the right side of GUI can work for it.
+As you can see in the final version of GUI, everything is accessible in a window and the client can do everything in one window and depends on what the user selects the right side of GUI can work for it and everything will be done in three simple steps.
 
-![](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/clientscreenshot.png)
+![](https://github.com/mbagheri20/PWP-2021-MJL/blob/master/clientscreenshot-wf.png)
 
 ## Client implementation
 
