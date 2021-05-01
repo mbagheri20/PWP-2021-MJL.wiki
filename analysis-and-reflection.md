@@ -78,7 +78,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
-
+For future work, It is possible to add more features to the client and server application.
 
 ## Lessons learnt
 
@@ -117,7 +117,8 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
-
+In this course, we learned the concepts of Web API and the different architectures. Also, find out that what is it hypermedia and how we can use that.
+Based on things we understood about REST, we learned how to design and implement a Web API and how to document it very well. In the final step, we learn how to test our API.
 
 ## Comments about the project
 
@@ -156,6 +157,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+The main difficulty in project in first step due to the pandemic was that find the right team partner and handel team wotking in project. but we solve it with forums and groups we have on social media also we have two weekly meetings that helped us to manage our team and reach our targets. 
+Also in some points, there isn't enough time for delivery parts. However, we solved this problem with the course's teacher and assistant.
 
 
 ## Comments about the course
@@ -194,11 +197,12 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+One of thing that can be improve in course is the excersises feedbacks in lovelace that in first steps were a little strange for us that we gave helps by communicating with course teachers and assistant.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||Mohammad Bagheri|30 minutes| 
 |||| 
 |||| 
 |||| 
