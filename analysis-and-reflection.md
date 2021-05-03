@@ -202,7 +202,7 @@ One of thing that can be improve in course is the excersises feedbacks in lovela
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Mohammad Bagheri|30 minutes| 
+|analysis and reflection|Mohammad Bagheri|30 minutes| 
 |||| 
 |||| 
 |||| 
