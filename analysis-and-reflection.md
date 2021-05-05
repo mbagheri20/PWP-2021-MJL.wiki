@@ -78,7 +78,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
-For future work, It is possible to add more features to the client and server application. For example, we can add some other fields to tables like Dielectric tensors that can be used in thermal properties studies. Also, we can add JMOL(http://jmol.sourceforge.net/) to the client that shows chemical structures in 3D. 
+For future work, It is possible to add more features to the client and server application. For example, we can add some other fields to tables like Dielectric tensors that can be used in thermal properties studies. Also, we can add JMOL(http://jmol.sourceforge.net/) to the client that shows chemical structures in 3D. We could also improve the data representation and overall look for the client. For the actual api, cascading delete would be a big improvment.
 
 ## Lessons learnt
 
