@@ -119,6 +119,7 @@ Discuss in this section the things that you would have done differently if you s
 
 In this course, we learned the concepts of Web API and the different architectures. Also, find out that what is it hypermedia and how we can use that.
 Based on things we understood about REST, we learned how to design and implement a Web API and how to document it very well. In the final step, we learn how to test our API.
+This course took a quite a bit of work to get done. I think adjusting expectations and possibly taking less other courses would have helped with the workload.
 
 ## Comments about the project
 
@@ -157,8 +158,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
-The main difficulty in project in first step due to the pandemic was that find the right team partner and handel team wotking in project. but we solve it with forums and groups we have on social media also we have two weekly meetings that helped us to manage our team and reach our targets. 
-Also in some points, there isn't enough time for delivery parts. However, we solved this problem with the course's teacher and assistant.
+The main difficulty in project in first step due to the pandemic was that find the right team partner and handle team working in project. But we solve it with forums and groups we have on social media. Also we have two weekly meetings that helped us to manage our team and reach our targets. 
+Also in some points, there isn't enough time for delivery parts. However, we solved this problem with the course's teacher and assistant. As previously said, the work amount was a lot for 5 credit course and I believe work quality suffered because of that.
 
 
 ## Comments about the course
@@ -197,13 +198,13 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
-One of thing that can be improve in course is the excersises feedbacks in lovelace that in first steps were a little strange for us that we gave helps by communicating with course teachers and assistant.
+One of thing that can be improve in course is the exercise feedback in Lovelace that in first steps were a little strange for us that we gave helps by communicating with course teachers and assistant. We discussed about the workload and how many credits this course is and it feels like there is a lot of work for a 5 credit course. The Apiary exercises were quite annoying to get done. The course was interesting and in my opinion it was good choice despite the workload. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |analysis and reflection|Mohammad Bagheri|30 minutes| 
-|||| 
+|Analysis and reflection|Lasse Hyyryläinen|30 minutes| 
 |||| 
 |||| 
 |||| 
