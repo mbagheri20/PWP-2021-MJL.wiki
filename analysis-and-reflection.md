@@ -208,6 +208,6 @@ Exercises were also oddly structured, in future, hints should be more pronounced
 |:------: |:----------:|:----------------:|
 |analysis and reflection|Mohammad Bagheri|30 minutes| 
 |Analysis and reflection|Lasse Hyyryläinen|30 minutes| 
-|||| 
+|Analysis and reflection|Joni Barsk|30 minutes| 
 |||| 
 |||| 
